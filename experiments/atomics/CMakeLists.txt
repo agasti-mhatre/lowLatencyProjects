@@ -21,6 +21,7 @@ target_link_libraries(
 
 target_compile_options(
         atomics_benchmark PRIVATE
+        -fno-tree-loop-optimize
         -g
 )
 
