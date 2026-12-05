@@ -1,2 +1,3 @@
 add_subdirectory(branch_prediction)
 add_subdirectory(atomics)
+add_subdirectory(prefetching)
